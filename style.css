@@ -1,0 +1,231 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    background:#000;
+
+    font-family:
+    "Segoe UI",
+    sans-serif;
+
+}
+
+body{
+
+    position:relative;
+
+}
+
+/* ===================== */
+/* CANVAS */
+/* ===================== */
+
+#space,
+#heart{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+}
+
+#space{
+
+    z-index:1;
+
+}
+
+#heart{
+
+    z-index:2;
+
+}
+
+/* ===================== */
+/* YAZILAR */
+/* ===================== */
+
+#content{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    text-align:center;
+
+    z-index:5;
+
+    pointer-events:none;
+
+    width:90%;
+
+}
+
+#title{
+
+    color:#fff;
+
+    font-size:clamp(40px,8vw,80px);
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    text-shadow:
+    0 0 15px #ff4d6d,
+    0 0 40px crimson,
+    0 0 80px red;
+
+    opacity:0;
+
+    transition:1.2s;
+
+}
+
+#subtitle{
+
+    margin-top:18px;
+
+    color:#ffd1dc;
+
+    font-size:clamp(18px,3vw,30px);
+
+    letter-spacing:2px;
+
+    opacity:0;
+
+    transition:1.2s;
+
+}
+
+#quote{
+
+    margin-top:28px;
+
+    color:white;
+
+    font-size:clamp(15px,2.5vw,22px);
+
+    opacity:0;
+
+    line-height:1.7;
+
+    transition:1.2s;
+
+}
+
+/* ===================== */
+/* PARLAMA */
+/* ===================== */
+
+#glow{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:65vw;
+    height:65vw;
+
+    max-width:700px;
+    max-height:700px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+    circle,
+    rgba(255,30,80,.22),
+    transparent 70%);
+
+    filter:blur(45px);
+
+    animation:
+    glow 4s ease-in-out infinite;
+
+    z-index:0;
+
+}
+
+/* ===================== */
+/* ANİMASYONLAR */
+/* ===================== */
+
+@keyframes glow{
+
+    0%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1.18);
+
+    }
+
+    100%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+
+    }
+
+}
+
+/* ===================== */
+/* TELEFON */
+/* ===================== */
+
+@media(max-width:768px){
+
+    #title{
+
+        letter-spacing:2px;
+
+    }
+
+    #subtitle{
+
+        margin-top:12px;
+
+    }
+
+    #quote{
+
+        width:95%;
+
+        margin:auto;
+
+        margin-top:18px;
+
+    }
+
+}
